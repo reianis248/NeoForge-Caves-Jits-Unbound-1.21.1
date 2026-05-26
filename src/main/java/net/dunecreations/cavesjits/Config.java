@@ -1,4 +1,4 @@
-package net.dunecreation.cavescliffsunbound;
+package net.dunecreations.cavesjits;
 
 import java.util.List;
 

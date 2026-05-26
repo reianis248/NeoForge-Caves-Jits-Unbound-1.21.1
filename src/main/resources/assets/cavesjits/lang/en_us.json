@@ -1,0 +1,59 @@
+{
+  "creativetab.cavesjits.ccunbound": "Create & Cliffs",
+
+  "item.cavesjits.brinecore_shard": "Brinecore Shard",
+  "item.cavesjits.tide_crystal": "Tide Crystal",
+  "item.cavesjits.ruby": "Ruby",
+  "item.cavesjits.raw_darksteel": "Raw Darksteel",
+  "item.cavesjits.darksteel_ingot": "Darksteel Ingot",
+  "item.cavesjits.luminite_shard": "Luminite Shard",
+
+  "block.cavesjits.brinecore": "Brinecore",
+  "block.cavesjits.tide_crystal_ore": "Tide Crystal Ore",
+  "block.cavesjits.ruby_ore": "Ruby Ore",
+  "block.cavesjits.muddy_darksteel_ore": "Muddy Darksteel Ore",
+  "block.cavesjits.buried_luminite_ore": "Buried Luminite",
+
+  "item.cavesjits.tide_crystal_sword": "Tide Crystal Sword",
+  "item.cavesjits.tide_crystal_axe": "Tide Crystal Axe",
+  "item.cavesjits.tide_crystal_pickaxe": "Tide Crystal Pickaxe",
+  "item.cavesjits.tide_crystal_shovel": "Tide Crystal Shovel",
+  "item.cavesjits.tide_crystal_hoe": "Tide Crystal Hoe",
+
+  "item.cavesjits.darksteel_sword": "Darksteel Sword",
+  "item.cavesjits.darksteel_axe": "Darksteel Axe",
+  "item.cavesjits.darksteel_pickaxe": "Darksteel Pickaxe",
+  "item.cavesjits.darksteel_shovel": "Darksteel Shovel",
+  "item.cavesjits.darksteel_hoe": "Darksteel Hoe",
+
+  "item.cavesjits.emerald_sword": "Emerald Sword",
+  "item.cavesjits.emerald_axe": "Emerald Axe",
+  "item.cavesjits.emerald_pickaxe": "Emerald Pickaxe",
+  "item.cavesjits.emerald_shovel": "Emerald Shovel",
+  "item.cavesjits.emerald_hoe": "Emerald Hoe",
+
+  "item.cavesjits.amethyst_sword": "Amethyst Sword",
+  "item.cavesjits.amethyst_axe": "Amethyst Axe",
+  "item.cavesjits.amethyst_pickaxe": "Amethyst Pickaxe",
+  "item.cavesjits.amethyst_shovel": "Amethyst Shovel",
+  "item.cavesjits.amethyst_hoe": "Amethyst Hoe",
+
+  "item.cavesjits.ruby_sword": "Ruby Sword",
+  "item.cavesjits.ruby_axe": "Ruby Axe",
+  "item.cavesjits.ruby_pickaxe": "Ruby Pickaxe",
+  "item.cavesjits.ruby_shovel": "Ruby Shovel",
+  "item.cavesjits.ruby_hoe": "Ruby Hoe",
+
+  "item.cavesjits.luminite_sword": "Luminite Sword",
+  "item.cavesjits.luminite_axe": "Luminite Axe",
+  "item.cavesjits.luminite_pickaxe": "Luminite Pickaxe",
+  "item.cavesjits.luminite_shovel": "Luminite Shovel",
+  "item.cavesjits.luminite_hoe": "Luminite Hoe",
+
+  "item.cavesjits.brinecore_sword": "Brinecore Sword",
+  "item.cavesjits.brinecore_axe": "Brinecore Axe",
+  "item.cavesjits.brinecore_pickaxe": "Brinecore Pickaxe",
+  "item.cavesjits.brinecore_shovel": "Brinecore Shovel",
+  "item.cavesjits.brinecore_hoe": "Brinecore Hoe"
+
+}
