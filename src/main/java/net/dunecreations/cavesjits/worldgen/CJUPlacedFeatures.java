@@ -28,9 +28,9 @@ public class CJUPlacedFeatures {
         register(context, RUBY_ORE_PLACED_KEY, configuredFeatures.getOrThrow(CJUConfiguredFeatures.OVERWORLD_RUBY_ORE_KEY),
                 CJUOrePlacement.commonOrePlacement(4, HeightRangePlacement.uniform(VerticalAnchor.absolute(-12), VerticalAnchor.absolute(48))));
         register(context, LUMINITE_ORE_PLACED_KEY, configuredFeatures.getOrThrow(CJUConfiguredFeatures.OVERWORLD_LUMINITE_ORE_KEY),
-                CJUOrePlacement.commonOrePlacement(12, HeightRangePlacement.uniform(VerticalAnchor.absolute(88), VerticalAnchor.absolute(268))));
+                CJUOrePlacement.commonOrePlacement(12, HeightRangePlacement.uniform(VerticalAnchor.absolute(35), VerticalAnchor.absolute(208))));
         register(context, MUDDY_DARKSTEEL_ORE_PLACED_KEY, configuredFeatures.getOrThrow(CJUConfiguredFeatures.OVERWORLD_MUDDY_DARKSTEEL_ORE_KEY),
-                CJUOrePlacement.commonOrePlacement(14, HeightRangePlacement.uniform(VerticalAnchor.absolute(88), VerticalAnchor.absolute(208))));
+                CJUOrePlacement.commonOrePlacement(14, HeightRangePlacement.uniform(VerticalAnchor.absolute(45), VerticalAnchor.absolute(208))));
 
     }
 
