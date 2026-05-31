@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "cavesjits:block/buried_luminite_ore"
+  }
+}

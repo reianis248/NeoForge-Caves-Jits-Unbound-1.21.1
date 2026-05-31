@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:mangrove_swamp",
+  "features": "cavesjits:muddy_darksteel_ore_placed",
+  "step": "underground_ores"
+}

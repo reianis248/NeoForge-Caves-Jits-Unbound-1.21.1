@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "cavesjits:tide_crystal_axe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tide_crystal": {
+      "conditions": {
+        "items": [
+          {
+            "items": "cavesjits:tide_crystal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tide_crystal"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "cavesjits:tide_crystal_axe"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_darksteel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "cavesjits:raw_darksteel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:darksteel_ingot_from_smelting_raw_darksteel"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_darksteel"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:darksteel_ingot_from_smelting_raw_darksteel"
+    ]
+  }
+}

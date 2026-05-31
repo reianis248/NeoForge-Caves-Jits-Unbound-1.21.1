@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_buried_luminite_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "cavesjits:buried_luminite_ore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:luminite_shard_from_blasting_buried_luminite_ore"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_buried_luminite_ore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:luminite_shard_from_blasting_buried_luminite_ore"
+    ]
+  }
+}

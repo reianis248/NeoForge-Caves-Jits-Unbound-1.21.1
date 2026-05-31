@@ -2,8 +2,8 @@ package net.dunecreations.cavesjits;
 
 import net.dunecreations.cavesjits.block.CaveMineralBlocks;
 import net.dunecreations.cavesjits.item.CaveMineralItems;
-import net.dunecreations.cavesjits.item.ModCreativeModeTabs;
-import net.dunecreations.cavesjits.item.ModTools;
+import net.dunecreations.cavesjits.item.CJUCreativeModeTabs;
+import net.dunecreations.cavesjits.item.CJUTools;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.config.ModConfig;
@@ -40,10 +40,10 @@ public class CavesJitsUnbound {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
-        ModCreativeModeTabs.register(modEventBus);
+        CJUCreativeModeTabs.register(modEventBus);
         CaveMineralItems.register(modEventBus);
         CaveMineralBlocks.register(modEventBus);
-        ModTools.register(modEventBus);
+        CJUTools.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -73,57 +73,57 @@ public class CavesJitsUnbound {
             event.accept(CaveMineralBlocks.BURIED_LUMINITE_ORE);
         }
         if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
-            event.accept(ModTools.TIDE_CRYSTAL_SHOVEL);
-            event.accept(ModTools.TIDE_CRYSTAL_PICKAXE);
-            event.accept(ModTools.TIDE_CRYSTAL_AXE);
-            event.accept(ModTools.TIDE_CRYSTAL_HOE);
+            event.accept(CJUTools.TIDE_CRYSTAL_SHOVEL);
+            event.accept(CJUTools.TIDE_CRYSTAL_PICKAXE);
+            event.accept(CJUTools.TIDE_CRYSTAL_AXE);
+            event.accept(CJUTools.TIDE_CRYSTAL_HOE);
 
-            event.accept(ModTools.DARKSTEEL_SWORD);
-            event.accept(ModTools.DARKSTEEL_PICKAXE);
-            event.accept(ModTools.DARKSTEEL_AXE);
-            event.accept(ModTools.DARKSTEEL_HOE);
+            event.accept(CJUTools.DARKSTEEL_SHOVEL);
+            event.accept(CJUTools.DARKSTEEL_PICKAXE);
+            event.accept(CJUTools.DARKSTEEL_AXE);
+            event.accept(CJUTools.DARKSTEEL_HOE);
 
-            event.accept(ModTools.EMERALD_SHOVEL);
-            event.accept(ModTools.EMERALD_PICKAXE);
-            event.accept(ModTools.EMERALD_AXE);
-            event.accept(ModTools.EMERALD_HOE);
+            event.accept(CJUTools.EMERALD_SHOVEL);
+            event.accept(CJUTools.EMERALD_PICKAXE);
+            event.accept(CJUTools.EMERALD_AXE);
+            event.accept(CJUTools.EMERALD_HOE);
 
-            event.accept(ModTools.AMETHYST_SHOVEL);
-            event.accept(ModTools.AMETHYST_PICKAXE);
-            event.accept(ModTools.AMETHYST_AXE);
-            event.accept(ModTools.AMETHYST_HOE);
+            event.accept(CJUTools.AMETHYST_SHOVEL);
+            event.accept(CJUTools.AMETHYST_PICKAXE);
+            event.accept(CJUTools.AMETHYST_AXE);
+            event.accept(CJUTools.AMETHYST_HOE);
 
-            event.accept(ModTools.RUBY_SHOVEL);
-            event.accept(ModTools.RUBY_PICKAXE);
-            event.accept(ModTools.RUBY_AXE);
-            event.accept(ModTools.RUBY_HOE);
+            event.accept(CJUTools.RUBY_SHOVEL);
+            event.accept(CJUTools.RUBY_PICKAXE);
+            event.accept(CJUTools.RUBY_AXE);
+            event.accept(CJUTools.RUBY_HOE);
 
-            event.accept(ModTools.LUMINITE_SHOVEL);
-            event.accept(ModTools.LUMINITE_PICKAXE);
-            event.accept(ModTools.LUMINITE_AXE);
-            event.accept(ModTools.LUMINITE_HOE);
+            event.accept(CJUTools.LUMINITE_SHOVEL);
+            event.accept(CJUTools.LUMINITE_PICKAXE);
+            event.accept(CJUTools.LUMINITE_AXE);
+            event.accept(CJUTools.LUMINITE_HOE);
 
-            event.accept(ModTools.BRINECORE_SHOVEL);
-            event.accept(ModTools.BRINECORE_PICKAXE);
-            event.accept(ModTools.BRINECORE_AXE);
-            event.accept(ModTools.BRINECORE_HOE);
+            event.accept(CJUTools.BRINECORE_SHOVEL);
+            event.accept(CJUTools.BRINECORE_PICKAXE);
+            event.accept(CJUTools.BRINECORE_AXE);
+            event.accept(CJUTools.BRINECORE_HOE);
         }
         if (event.getTabKey() == CreativeModeTabs.COMBAT) {
-            event.accept(ModTools.TIDE_CRYSTAL_SWORD);
-            event.accept(ModTools.DARKSTEEL_SWORD);
-            event.accept(ModTools.EMERALD_SWORD);
-            event.accept(ModTools.AMETHYST_SWORD);
-            event.accept(ModTools.RUBY_SWORD);
-            event.accept(ModTools.LUMINITE_SWORD);
-            event.accept(ModTools.BRINECORE_SWORD);
+            event.accept(CJUTools.TIDE_CRYSTAL_SWORD);
+            event.accept(CJUTools.DARKSTEEL_SWORD);
+            event.accept(CJUTools.EMERALD_SWORD);
+            event.accept(CJUTools.AMETHYST_SWORD);
+            event.accept(CJUTools.RUBY_SWORD);
+            event.accept(CJUTools.LUMINITE_SWORD);
+            event.accept(CJUTools.BRINECORE_SWORD);
 
-            event.accept(ModTools.TIDE_CRYSTAL_AXE);
-            event.accept(ModTools.DARKSTEEL_AXE);
-            event.accept(ModTools.EMERALD_AXE);
-            event.accept(ModTools.AMETHYST_AXE);
-            event.accept(ModTools.RUBY_AXE);
-            event.accept(ModTools.LUMINITE_AXE);
-            event.accept(ModTools.BRINECORE_AXE);
+            event.accept(CJUTools.TIDE_CRYSTAL_AXE);
+            event.accept(CJUTools.DARKSTEEL_AXE);
+            event.accept(CJUTools.EMERALD_AXE);
+            event.accept(CJUTools.AMETHYST_AXE);
+            event.accept(CJUTools.RUBY_AXE);
+            event.accept(CJUTools.LUMINITE_AXE);
+            event.accept(CJUTools.BRINECORE_AXE);
         }
     }
 

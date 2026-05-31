@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "brinecore_shard",
+  "ingredient": {
+    "item": "cavesjits:brinecore"
+  },
+  "result": {
+    "count": 1,
+    "id": "cavesjits:brinecore_shard"
+  }
+}

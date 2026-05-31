@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "darksteel_ingot",
+  "ingredient": {
+    "item": "cavesjits:raw_darksteel"
+  },
+  "result": {
+    "count": 1,
+    "id": "cavesjits:darksteel_ingot"
+  }
+}
