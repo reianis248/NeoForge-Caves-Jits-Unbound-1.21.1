@@ -15,9 +15,9 @@ public class CJUCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CavesJitsUnbound.MOD_ID);
 
-    public static final Supplier<CreativeModeTab> CC_UNBOUND = CREATIVE_MODE_TAB.register("cc_unbound",
+    public static final Supplier<CreativeModeTab> CJ_UNBOUND = CREATIVE_MODE_TAB.register("cj_unbound",
             () -> CreativeModeTab.builder()
-            .title(Component.translatable("creativetab.cavesjits.ccunbound"))
+            .title(Component.translatable("creativetab.cavesjits.cjunbound"))
             .icon(() -> new ItemStack(CaveMineralItems.BRINECORE_SHARD.get()))
             .displayItems((parameters, output) -> {
                 // ITEMS
