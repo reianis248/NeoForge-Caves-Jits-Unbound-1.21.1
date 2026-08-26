@@ -14,6 +14,12 @@ public class CJUTags {
         public static final TagKey<Block> MUD_ORE_REPLACEABLES = createTag("mud_ore_replaceables");
 
 
+//        A Stalagmite is a Drip Stone that stays on the ground going up.
+        public static final TagKey<Block> STALAGMITE = createTag("stalagmite");
+//        A Stalactite is a Drip Stone that hangs from the roof/top.
+        public static final TagKey<Block> STALACTITE = createTag("stalactite");
+
+
         public static final TagKey<Block> NEEDS_BRINECORE_TOOL = createTag("needs_brinecore_tool");
         public static final TagKey<Block> INCORRECT_FOR_BRINECORE_TOOL = createTag("incorrect_for_brinecore_tool");
 

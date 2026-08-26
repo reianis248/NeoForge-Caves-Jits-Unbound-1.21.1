@@ -44,6 +44,5 @@ public class CJUBlockTagProvider extends BlockTagsProvider {
                 .add(Blocks.SAND)
                 .add(Blocks.SUSPICIOUS_SAND)
                 .add(Blocks.SANDSTONE);
-
     }
 }

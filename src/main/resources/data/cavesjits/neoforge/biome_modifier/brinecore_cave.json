@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:plains",
+  "features": [
+    "cavesjits:brinecore_overrides",
+    "cavesjits:calcite_salt_deposits",
+    "cavesjits:glowing_crystal_pillars"
+  ],
+  "step": "underground_ores"
+}
