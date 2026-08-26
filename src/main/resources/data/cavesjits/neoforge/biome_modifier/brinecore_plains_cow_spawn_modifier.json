@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "cavesjits:brinecore_plains",
+  "spawners": {
+    "type": "minecraft:cow",
+    "maxCount": 3,
+    "minCount": 2,
+    "weight": 8
+  }
+}

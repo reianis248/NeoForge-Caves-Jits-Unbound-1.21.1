@@ -3,7 +3,7 @@
   "weight": 5,
   "biome_previews": [
     {
-      "biome": "cavesjits:brinecore_cave",
+      "biome": "cavesjits:brinecore_plains",
       "parameters": {
         "temperature": [-0.5, 0.5],
         "humidity": [-0.5, 0.5],

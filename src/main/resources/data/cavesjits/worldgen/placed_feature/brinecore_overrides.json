@@ -2,7 +2,7 @@
   "feature": {
     "type": "minecraft:ore",
     "config": {
-      "size": 45,
+      "size": 25,
       "discard_chance_on_air_exposure": 0.0,
       "targets": [
         {
@@ -20,7 +20,7 @@
   "placement": [
     {
       "type": "minecraft:count",
-      "count": 40
+      "count": 32
     },
     {
       "type": "minecraft:in_square"
