@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "cavesjits:brinecore_ales",
+  "features": [
+    "cavesjits:brinecore_overrides_placed",
+    "cavesjits:calcite_salt_deposits_placed",
+    "cavesjits:glowing_crystal_pillars_placed"
+  ],
+  "step": "underground_decoration"
+}

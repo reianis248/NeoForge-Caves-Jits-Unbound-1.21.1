@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "cavesjits:red_oxide_caves",
+  "features": "cavesjits:red_oxide_waterplut_placed",
+  "step": "underground_decoration"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "cavesjits:cju_cave_pocket",
+  "config": {
+    "core_block": {
+      "Name": "minecraft:air"
+    },
+    "lining_block": {
+      "Name": "cavesjits:red_oxide_crystal_block"
+    },
+    "liquid_block": {
+      "Name": "minecraft:water",
+      "Properties": {
+        "level": "0"
+      }
+    }
+  }
+}

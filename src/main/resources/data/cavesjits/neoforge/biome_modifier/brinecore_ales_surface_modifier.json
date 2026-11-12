@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "cavesjits:brinecore_ales",
+  "features": [
+    "cavesjits:brinecore_ales_surface_trees_placed",
+    "minecraft:trees_plains",
+    "minecraft:grass_bonemeal",
+    "minecraft:patch_tall_grass",
+    "minecraft:patch_tall_grass_2",
+    "minecraft:oak",
+    "minecraft:flower_plains"
+  ],
+  "step": "vegetal_decoration"
+}

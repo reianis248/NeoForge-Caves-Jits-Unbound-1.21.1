@@ -1,4 +1,6 @@
 {
+  "biome.cavesjits.brinecore_ales": "Brinecore Ales",
+
   "creativetab.cavesjits.cjunbound": "Caves & Jits",
 
   "item.cavesjits.brinecore_shard": "Brinecore Shard",
@@ -7,12 +9,14 @@
   "item.cavesjits.raw_darksteel": "Raw Darksteel",
   "item.cavesjits.darksteel_ingot": "Darksteel Ingot",
   "item.cavesjits.luminite_shard": "Luminite Shard",
+  "item.cavesjits.red_oxide_crystal_shard": "Rec Oxide Crystal Shard",
 
   "block.cavesjits.brinecore": "Brinecore",
   "block.cavesjits.tide_crystal_ore": "Tide Crystal Ore",
   "block.cavesjits.ruby_ore": "Ruby Ore",
   "block.cavesjits.muddy_darksteel_ore": "Muddy Darksteel Ore",
   "block.cavesjits.buried_luminite_ore": "Buried Luminite",
+  "block.cavesjits.red_oxide_crystal_block": "Red Oxide Crystal Block",
 
   "item.cavesjits.tide_crystal_sword": "Tide Crystal Sword",
   "item.cavesjits.tide_crystal_axe": "Tide Crystal Axe",
