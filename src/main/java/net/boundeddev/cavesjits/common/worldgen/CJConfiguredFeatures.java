@@ -1,8 +1,8 @@
 package net.boundeddev.cavesjits.common.worldgen;
 
-import net.boundeddev.cavesjits.CavesJitsUnbound;
-import net.boundeddev.cavesjits.common.block.CaveMineralBlocks;
-import net.boundeddev.cavesjits.common.item.util.CJUTags;
+import net.boundeddev.cavesjits.CavesJits;
+import net.boundeddev.cavesjits.common.block.registries.CaveMineralBlocks;
+import net.boundeddev.cavesjits.common.item.util.CJTags;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.ResourceKey;
@@ -17,7 +17,7 @@ import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 
 import java.util.List;
 
-public class CJUConfiguredFeatures {
+public class CJConfiguredFeatures {
     // CF -> PF -> BM
     public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_TIDE_CRYSTAL_ORE_KEY = registerKey("tide_crystal_ore");
     public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_RUBY_ORE_KEY = registerKey("ruby_ore");
@@ -28,8 +28,8 @@ public class CJUConfiguredFeatures {
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
 
         RuleTest stoneReplaceables = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
-        RuleTest sandReplaceables = new TagMatchTest(CJUTags.Blocks.SAND_ORE_REPLACEABLES);
-        RuleTest mudReplaceables = new TagMatchTest(CJUTags.Blocks.MUD_ORE_REPLACEABLES);
+        RuleTest sandReplaceables = new TagMatchTest(CJTags.Blocks.SAND_ORE_REPLACEABLES);
+        RuleTest mudReplaceables = new TagMatchTest(CJTags.Blocks.MUD_ORE_REPLACEABLES);
 
         List<OreConfiguration.TargetBlockState> overworldTideCrystalOres = List.of(
                 OreConfiguration.target(stoneReplaceables, CaveMineralBlocks.TIDE_CRYSTAL_ORE.get().defaultBlockState())
@@ -51,7 +51,7 @@ public class CJUConfiguredFeatures {
     }
 
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {
-        return ResourceKey.create(Registries.CONFIGURED_FEATURE, ResourceLocation.fromNamespaceAndPath(CavesJitsUnbound.MOD_ID, name));
+        return ResourceKey.create(Registries.CONFIGURED_FEATURE, ResourceLocation.fromNamespaceAndPath(CavesJits.MOD_ID, name));
     }
 
     private static <FC extends FeatureConfiguration, F extends Feature<FC>> void register(BootstrapContext<ConfiguredFeature<?, ?>> context,

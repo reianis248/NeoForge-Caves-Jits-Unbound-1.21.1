@@ -1,4 +1,4 @@
-package net.boundeddev.cavesjits.common.datagen;
+package net.boundeddev.cavesjits.common.data.provider;
 
 import net.boundeddev.cavesjits.common.item.CaveMineralItems;
 import net.minecraft.core.HolderLookup;
@@ -9,8 +9,8 @@ import net.neoforged.neoforge.registries.datamaps.builtin.NeoForgeDataMaps;
 
 import java.util.concurrent.CompletableFuture;
 
-public class CJUDataMapProvider extends DataMapProvider {
-    protected CJUDataMapProvider(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> lookupProvider) {
+public class CJDataMapProvider extends DataMapProvider {
+    public CJDataMapProvider(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> lookupProvider) {
         super(packOutput, lookupProvider);
     }
 

@@ -1,6 +1,6 @@
-package net.boundeddev.cavesjits.common.block;
+package net.boundeddev.cavesjits.common.block.registries;
 
-import net.boundeddev.cavesjits.CavesJitsUnbound;
+import net.boundeddev.cavesjits.CavesJits;
 import net.boundeddev.cavesjits.common.item.CaveMineralItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -16,7 +16,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import java.util.function.Supplier;
 
 public class CaveMineralBlocks {
-    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(CavesJitsUnbound.MOD_ID);
+    public static final DeferredRegister.Blocks MINERALBLOCK = DeferredRegister.createBlocks(CavesJits.MOD_ID);
 
     public static final DeferredBlock<Block> BRINECORE = registerMineralBlock(
             "brinecore",
@@ -65,6 +65,7 @@ public class CaveMineralBlocks {
                     .strength(3.0F)
                     .requiresCorrectToolForDrops()
                     .mapColor(MapColor.COLOR_RED)
+                    .lightLevel(state -> 5)
             ));
     public static final DeferredBlock<Block> SALT_CRYSTAL_BLOCK = registerMineralBlock(
             "salt_crystal_block",
@@ -78,7 +79,7 @@ public class CaveMineralBlocks {
 
 
     private static <T extends Block> DeferredBlock<T> registerMineralBlock(String name, Supplier<T> block) {
-        DeferredBlock<T> toReturn = BLOCKS.register(name, block);
+        DeferredBlock<T> toReturn = MINERALBLOCK.register(name, block);
         registerBlockItem(name, toReturn);
         return toReturn;
     }
@@ -88,6 +89,6 @@ public class CaveMineralBlocks {
     }
 
     public static void register(IEventBus eventBus) {
-        BLOCKS.register(eventBus);
+        MINERALBLOCK.register(eventBus);
     }
 }

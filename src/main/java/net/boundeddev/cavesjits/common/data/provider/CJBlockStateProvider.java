@@ -1,15 +1,15 @@
-package net.boundeddev.cavesjits.common.datagen;
+package net.boundeddev.cavesjits.common.data.provider;
 
-import net.boundeddev.cavesjits.CavesJitsUnbound;
-import net.boundeddev.cavesjits.common.block.CaveMineralBlocks;
+import net.boundeddev.cavesjits.CavesJits;
+import net.boundeddev.cavesjits.common.block.registries.CaveMineralBlocks;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.registries.DeferredBlock;
 
-public class CJUBlockStateProvider extends BlockStateProvider {
-    public CJUBlockStateProvider(PackOutput output, ExistingFileHelper exFileHelper) {
-        super(output, CavesJitsUnbound.MOD_ID, exFileHelper);
+public class CJBlockStateProvider extends BlockStateProvider {
+    public CJBlockStateProvider(PackOutput output, ExistingFileHelper exFileHelper) {
+        super(output, CavesJits.MOD_ID, exFileHelper);
     }
 
     @Override

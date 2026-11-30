@@ -1,8 +1,8 @@
-package net.boundeddev.cavesjits.common.datagen;
+package net.boundeddev.cavesjits.common.data.provider;
 
-import net.boundeddev.cavesjits.CavesJitsUnbound;
-import net.boundeddev.cavesjits.common.block.CaveMineralBlocks;
-import net.boundeddev.cavesjits.common.item.util.CJUTags;
+import net.boundeddev.cavesjits.CavesJits;
+import net.boundeddev.cavesjits.common.block.registries.CaveMineralBlocks;
+import net.boundeddev.cavesjits.common.item.util.CJTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -13,9 +13,9 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.CompletableFuture;
 
-public class CJUBlockTagProvider extends BlockTagsProvider {
-    public CJUBlockTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
-        super(output, lookupProvider, CavesJitsUnbound.MOD_ID, existingFileHelper);
+public class CJBlockTagProvider extends BlockTagsProvider {
+    public CJBlockTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
+        super(output, lookupProvider, CavesJits.MOD_ID, existingFileHelper);
     }
 
     @Override
@@ -36,11 +36,11 @@ public class CJUBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(CaveMineralBlocks.MUDDY_DARKSTEEL_ORE.get());
 
-        tag(CJUTags.Blocks.MUD_ORE_REPLACEABLES)
+        tag(CJTags.Blocks.MUD_ORE_REPLACEABLES)
                 .add(Blocks.MUD)
                 .add(Blocks.MUDDY_MANGROVE_ROOTS);
 
-        tag(CJUTags.Blocks.SAND_ORE_REPLACEABLES)
+        tag(CJTags.Blocks.SAND_ORE_REPLACEABLES)
                 .add(Blocks.SAND)
                 .add(Blocks.SUSPICIOUS_SAND)
                 .add(Blocks.SANDSTONE);

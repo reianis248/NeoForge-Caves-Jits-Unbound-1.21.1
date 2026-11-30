@@ -1,14 +1,16 @@
 package net.boundeddev.cavesjits.common.item.util;
 
-import net.boundeddev.cavesjits.CavesJitsUnbound;
+import net.boundeddev.cavesjits.CavesJits;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.BiomeTags;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 
-public class CJUTags {
+public class CJTags {
     public static class Blocks {
         public static final TagKey<Block> SAND_ORE_REPLACEABLES = createTag("sand_ore_replaceables");
         public static final TagKey<Block> MUD_ORE_REPLACEABLES = createTag("mud_ore_replaceables");
@@ -46,15 +48,24 @@ public class CJUTags {
 
 
         private static TagKey<Block> createTag(String name) {
-            return BlockTags.create(ResourceLocation.fromNamespaceAndPath(CavesJitsUnbound.MOD_ID, name));
+            return BlockTags.create(ResourceLocation.fromNamespaceAndPath(CavesJits.MOD_ID, name));
         }
     }
 
     public static class Items {
 
 
-        public static final TagKey<Item> createTag(String name) {
-            return ItemTags.create(ResourceLocation.fromNamespaceAndPath(CavesJitsUnbound.MOD_ID, name));
+        private static TagKey<Item> createTag(String name) {
+            return ItemTags.create(ResourceLocation.fromNamespaceAndPath(CavesJits.MOD_ID, name));
+        }
+    }
+
+    public static class Biomes {
+        public static final TagKey<Biome> CAVE_BIOMES = createTag("cave_biomes");
+
+
+        private static TagKey<Biome> createTag(String name) {
+            return TagKey.create(net.minecraft.core.registries.Registries.BIOME, ResourceLocation.fromNamespaceAndPath(CavesJits.MOD_ID, name));
         }
     }
 }

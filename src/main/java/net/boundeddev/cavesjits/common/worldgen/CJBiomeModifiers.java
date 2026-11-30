@@ -1,6 +1,6 @@
 package net.boundeddev.cavesjits.common.worldgen;
 
-import net.boundeddev.cavesjits.CavesJitsUnbound;
+import net.boundeddev.cavesjits.CavesJits;
 import net.minecraft.core.HolderSet;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
@@ -13,7 +13,7 @@ import net.neoforged.neoforge.common.world.BiomeModifier;
 import net.neoforged.neoforge.common.world.BiomeModifiers;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
 
-public class CJUBiomeModifiers {
+public class CJBiomeModifiers {
     public static final ResourceKey<BiomeModifier> ADD_TIDE_CRYSTAL_ORE = registerKey("add_tide_crystal_ore");
     public static final ResourceKey<BiomeModifier> ADD_RUBY_ORE = registerKey("add_ruby_ore");
     public static final ResourceKey<BiomeModifier> ADD_SAND_ORE = registerKey("add_sand_ore");
@@ -41,28 +41,28 @@ public class CJUBiomeModifiers {
 
         context.register(ADD_TIDE_CRYSTAL_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
                 biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
-                HolderSet.direct(placedFeatures.getOrThrow(CJUPlacedFeatures.TIDE_CRYSTAL_ORE_PLACED_KEY)),
+                HolderSet.direct(placedFeatures.getOrThrow(CJPlacedFeatures.TIDE_CRYSTAL_ORE_PLACED_KEY)),
                 GenerationStep.Decoration.UNDERGROUND_ORES
         ));
         context.register(ADD_RUBY_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
                 biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
-                HolderSet.direct(placedFeatures.getOrThrow(CJUPlacedFeatures.RUBY_ORE_PLACED_KEY)),
+                HolderSet.direct(placedFeatures.getOrThrow(CJPlacedFeatures.RUBY_ORE_PLACED_KEY)),
                 GenerationStep.Decoration.UNDERGROUND_ORES
         ));
         context.register(ADD_SAND_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
                 HolderSet.direct(biomes.getOrThrow(Biomes.DESERT)),
-                HolderSet.direct(placedFeatures.getOrThrow(CJUPlacedFeatures.LUMINITE_ORE_PLACED_KEY)),
+                HolderSet.direct(placedFeatures.getOrThrow(CJPlacedFeatures.LUMINITE_ORE_PLACED_KEY)),
                 GenerationStep.Decoration.UNDERGROUND_ORES
         ));
         context.register(ADD_MUDDY_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
                 HolderSet.direct(biomes.getOrThrow(Biomes.MANGROVE_SWAMP)),
-                HolderSet.direct(placedFeatures.getOrThrow(CJUPlacedFeatures.MUDDY_DARKSTEEL_ORE_PLACED_KEY)),
+                HolderSet.direct(placedFeatures.getOrThrow(CJPlacedFeatures.MUDDY_DARKSTEEL_ORE_PLACED_KEY)),
                 GenerationStep.Decoration.UNDERGROUND_ORES
         ));
 
     }
 
     private static ResourceKey<BiomeModifier> registerKey(String name) {
-        return ResourceKey.create(NeoForgeRegistries.Keys.BIOME_MODIFIERS, ResourceLocation.fromNamespaceAndPath(CavesJitsUnbound.MOD_ID, name));
+        return ResourceKey.create(NeoForgeRegistries.Keys.BIOME_MODIFIERS, ResourceLocation.fromNamespaceAndPath(CavesJits.MOD_ID, name));
     }
 }

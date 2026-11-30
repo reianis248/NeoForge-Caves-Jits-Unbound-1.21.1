@@ -1,13 +1,13 @@
 package net.boundeddev.cavesjits.common.item;
 
-import net.boundeddev.cavesjits.CavesJitsUnbound;
+import net.boundeddev.cavesjits.CavesJits;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 public class CaveMineralItems {
-    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(CavesJitsUnbound.MOD_ID);
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(CavesJits.MOD_ID);
 
     public static final DeferredItem<Item> BRINECORE_SHARD = ITEMS.register("brinecore_shard",
             () -> new Item(new Item.Properties()));

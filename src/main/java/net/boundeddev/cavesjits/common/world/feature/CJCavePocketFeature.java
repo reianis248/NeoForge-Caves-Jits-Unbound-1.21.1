@@ -1,7 +1,7 @@
 package net.boundeddev.cavesjits.common.world.feature;
 
 import com.mojang.serialization.Codec;
-import net.boundeddev.cavesjits.common.world.feature.configurations.CJUCavePocketConfiguration;
+import net.boundeddev.cavesjits.common.world.feature.configurations.CJCavePocketConfiguration;
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.WorldGenLevel;
@@ -10,7 +10,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 
-public class CJUCavePocketFeature extends Feature<CJUCavePocketConfiguration> {
+public class CJCavePocketFeature extends Feature<CJCavePocketConfiguration> {
 
     private static final int[][] BLOCKS = {
             {0, 0, 1, 0}, {0, 0, 2, 0}, {1, 0, 0, 0}, {1, 0, 1, 0}, {1, 0, 2, 0}, {1, 0, 3, 0}, {1, 0, 4, 0},
@@ -33,16 +33,16 @@ public class CJUCavePocketFeature extends Feature<CJUCavePocketConfiguration> {
             {3, 4, 4, 2}, {4, 4, 0, 2}, {4, 4, 1, 2}, {4, 4, 2, 2}, {4, 4, 3, 2}, {4, 4, 4, 2}
     };
 
-    public CJUCavePocketFeature(Codec<CJUCavePocketConfiguration> codec) {
+    public CJCavePocketFeature(Codec<CJCavePocketConfiguration> codec) {
         super(codec);
     }
 
     @Override
-    public boolean place(FeaturePlaceContext<CJUCavePocketConfiguration> context) {
+    public boolean place(FeaturePlaceContext<CJCavePocketConfiguration> context) {
         WorldGenLevel level = context.level();
         BlockPos origin = context.origin();
         RandomSource random = context.random();
-        CJUCavePocketConfiguration config = context.config();
+        CJCavePocketConfiguration config = context.config();
 
         if (origin.getY() > 40) return false;
 

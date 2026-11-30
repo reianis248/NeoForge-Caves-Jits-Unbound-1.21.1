@@ -1,6 +1,7 @@
-package net.boundeddev.cavesjits.common.datagen;
+package net.boundeddev.cavesjits.common.data.provider;
 
-import net.boundeddev.cavesjits.common.block.CaveMineralBlocks;
+import net.boundeddev.cavesjits.common.block.registries.CaveMineralBlocks;
+import net.boundeddev.cavesjits.common.block.registries.CaveStoneBlocks;
 import net.boundeddev.cavesjits.common.item.CaveMineralItems;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
@@ -18,26 +19,29 @@ import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 
 import java.util.Set;
+import java.util.stream.Stream;
 
-public class CJUBlockLootTableProvider extends BlockLootSubProvider {
-    protected CJUBlockLootTableProvider(HolderLookup.Provider registries) {
+public class CJBlockLootTableProvider extends BlockLootSubProvider {
+    public CJBlockLootTableProvider(HolderLookup.Provider registries) {
         super(Set.of(), FeatureFlags.REGISTRY.allFlags(), registries);
     }
 
     @Override
     protected void generate() {
-//        Drops The Block Itself.
+/**     Drops The Block Itself.
+        dropSelf(CaveMineralBlocks.EXAMPLE_BLOCK);
+**/
 
-//        dropSelf(CaveMineralBlocks.EXAMPLE_BLOCK);
-
-
-//        Drops a Minimum to Maximum Amount of Item(s).
-
-//        add(CaveMineralBlocks.TIDE_CRYSTAL_ORE.get(),
-//                block -> createMultipleOreDrops(CaveMineralBlocks.TIDE_CRYSTAL_ORE.get(), CaveMineralItems.TIDE_CRYSTAL.get(), 1, 3));
+/**     Drops a Minimum to Maximum Amount of Item(s).
+        add(CaveMineralBlocks.TIDE_CRYSTAL_ORE.get(),
+                block -> createMultipleOreDrops(CaveMineralBlocks.TIDE_CRYSTAL_ORE.get(), CaveMineralItems.TIDE_CRYSTAL.get(), 1, 3));
+**/
 
         dropSelf(CaveMineralBlocks.RED_OXIDE_CRYSTAL_BLOCK.get());
         dropSelf(CaveMineralBlocks.SALT_CRYSTAL_BLOCK.get());
+        dropSelf(CaveStoneBlocks.MARBLE.get());
+        dropSelf(CaveStoneBlocks.DARK_MARBLE.get());
+        dropSelf(CaveStoneBlocks.RED_OXIDE_STONE.get());
 
         add(CaveMineralBlocks.BRINECORE.get(),
                 block -> createMultipleOreDrops(CaveMineralBlocks.BRINECORE.get(), CaveMineralItems.BRINECORE_SHARD.get(), 1, 2));
@@ -50,7 +54,7 @@ public class CJUBlockLootTableProvider extends BlockLootSubProvider {
         add(CaveMineralBlocks.MUDDY_DARKSTEEL_ORE.get(),
                 block -> createMultipleOreDrops(CaveMineralBlocks.MUDDY_DARKSTEEL_ORE.get(), CaveMineralItems.RAW_DARKSTEEL.get(), 1, 4));
         add(CaveMineralBlocks.RED_OXIDE_CRYSTAL_BLOCK.get(),
-                block -> createMultipleOreDrops(CaveMineralBlocks.RED_OXIDE_CRYSTAL_BLOCK.get(), CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD.get(), 1, 3));
+                block -> createMultipleOreDrops(CaveMineralBlocks.RED_OXIDE_CRYSTAL_BLOCK.get(), CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD.get(), 0, 1));
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops) {
@@ -63,6 +67,12 @@ public class CJUBlockLootTableProvider extends BlockLootSubProvider {
 
     @Override
     protected Iterable<Block> getKnownBlocks() {
-        return CaveMineralBlocks.BLOCKS.getEntries().stream().map(Holder::value)::iterator;
+        return Stream.of(
+                        CaveMineralBlocks.MINERALBLOCK,
+                        CaveStoneBlocks.STONYBLOCK
+                )
+                .flatMap(deferredRegister -> deferredRegister.getEntries().stream())
+                .map(Holder::value)
+                .toList();
     }
 }
