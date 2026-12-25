@@ -1,5 +1,6 @@
 package net.boundeddev.cavesjits.common.data.provider;
 
+import net.boundeddev.cavesjits.common.block.registries.CJBuildingBlocks;
 import net.boundeddev.cavesjits.common.block.registries.CaveMineralBlocks;
 import net.boundeddev.cavesjits.common.block.registries.CaveStoneBlocks;
 import net.boundeddev.cavesjits.common.item.CaveMineralItems;
@@ -43,6 +44,11 @@ public class CJBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(CaveStoneBlocks.DARK_MARBLE.get());
         dropSelf(CaveStoneBlocks.RED_OXIDE_STONE.get());
 
+        dropSelf(CJBuildingBlocks.MARBLE_BRICKS.get());
+        dropSelf(CJBuildingBlocks.MARBLE_BRICK_STAIRS.get());
+        dropSelf(CJBuildingBlocks.MARBLE_BRICK_SLAB.get());
+
+
         add(CaveMineralBlocks.BRINECORE.get(),
                 block -> createMultipleOreDrops(CaveMineralBlocks.BRINECORE.get(), CaveMineralItems.BRINECORE_SHARD.get(), 1, 2));
         add(CaveMineralBlocks.TIDE_CRYSTAL_ORE.get(),
@@ -55,6 +61,12 @@ public class CJBlockLootTableProvider extends BlockLootSubProvider {
                 block -> createMultipleOreDrops(CaveMineralBlocks.MUDDY_DARKSTEEL_ORE.get(), CaveMineralItems.RAW_DARKSTEEL.get(), 1, 4));
         add(CaveMineralBlocks.RED_OXIDE_CRYSTAL_BLOCK.get(),
                 block -> createMultipleOreDrops(CaveMineralBlocks.RED_OXIDE_CRYSTAL_BLOCK.get(), CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD.get(), 0, 1));
+        add(CaveMineralBlocks.LEAD_ORE.get(),
+                block -> createMultipleOreDrops(CaveMineralBlocks.LEAD_ORE.get(), CaveMineralItems.RAW_LEAD.get(), 1, 3));
+        add(CaveMineralBlocks.DEEPSLATE_LEAD_ORE.get(),
+                block -> createMultipleOreDrops(CaveMineralBlocks.DEEPSLATE_LEAD_ORE.get(), CaveMineralItems.RAW_LEAD.get(), 2, 4));
+        add(CaveMineralBlocks.MARBLE_LEAD_ORE.get(),
+                block -> createMultipleOreDrops(CaveMineralBlocks.MARBLE_LEAD_ORE.get(), CaveMineralItems.RAW_LEAD.get(), 1, 3));
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops) {

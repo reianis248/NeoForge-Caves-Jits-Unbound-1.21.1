@@ -22,7 +22,6 @@ public class CJRegion extends Region {
 
     @Override
     public void addBiomes(Registry<Biome> registry, Consumer<Pair<Climate.ParameterPoint, ResourceKey<Biome>>> mapper) {
-//        ResourceKey<Biome> ASPEN_FOREST = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("camped", "aspen_forest"));
         ResourceKey<Biome> RED_OXIDE_CAVES = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("cavesjits", "red_oxide_caves"));
         ResourceKey<Biome> MUD_CAVES = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("cavesjits", "mud_caves"));
 

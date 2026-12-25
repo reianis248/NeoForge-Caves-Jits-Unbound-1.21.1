@@ -57,9 +57,9 @@ public class CJRecipeProvider extends RecipeProvider implements IConditionBuilde
 
 // Brinecore
         oreSmelting(recipeOutput, BRINECORE_SMELTABLES, RecipeCategory.MISC, CaveMineralItems.BRINECORE_SHARD.get(),
-                0.25f, 200, "brinecore_shard");
+                0.25f, 200, "brinecore");
         oreBlasting(recipeOutput, BRINECORE_SMELTABLES, RecipeCategory.MISC, CaveMineralItems.BRINECORE_SHARD.get(),
-                0.25f, 100, "brinecore_shard");
+                0.25f, 100, "brinecore");
 
         ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, CJTools.BRINECORE_SWORD.get())
                 .pattern(" B ")

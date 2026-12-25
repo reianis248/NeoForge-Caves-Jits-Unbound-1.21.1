@@ -3,6 +3,8 @@ package net.boundeddev.cavesjits.common.worldgen;
 import net.boundeddev.cavesjits.CavesJits;
 import net.boundeddev.cavesjits.common.block.registries.CaveMineralBlocks;
 import net.boundeddev.cavesjits.common.item.util.CJTags;
+import net.boundeddev.cavesjits.common.world.feature.JitFeatures;
+import net.boundeddev.cavesjits.common.world.feature.configurations.NbtConfig;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.ResourceKey;
@@ -23,9 +25,18 @@ public class CJConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_RUBY_ORE_KEY = registerKey("ruby_ore");
     public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_LUMINITE_ORE_KEY = registerKey("buried_luminite");
     public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_MUDDY_DARKSTEEL_ORE_KEY = registerKey("muddy_darksteel_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> WATERPLUT_KEY = registerKey("waterplut");
 
 
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
+
+        context.register(WATERPLUT_KEY, new ConfiguredFeature<>(
+                JitFeatures.NBT_FEATURE.get(),
+                new NbtConfig(List.of(
+                        ResourceLocation.fromNamespaceAndPath(CavesJits.MOD_ID, "red_oxide_type/golden_birch")
+                ))
+        ));
+
 
         RuleTest stoneReplaceables = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
         RuleTest sandReplaceables = new TagMatchTest(CJTags.Blocks.SAND_ORE_REPLACEABLES);

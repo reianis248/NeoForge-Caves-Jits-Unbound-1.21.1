@@ -20,6 +20,7 @@ public class CJItemModelProvider extends ItemModelProvider {
         basicItem(CaveMineralItems.LUMINITE_SHARD.get());
         basicItem(CaveMineralItems.RAW_DARKSTEEL.get());
         basicItem(CaveMineralItems.DARKSTEEL_INGOT.get());
+        basicItem(CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD.get());
 
 
         handheldItem(CJTools.BRINECORE_SWORD.get());

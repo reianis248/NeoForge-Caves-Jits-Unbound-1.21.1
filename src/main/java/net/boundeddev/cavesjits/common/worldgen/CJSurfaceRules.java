@@ -25,13 +25,13 @@ public class CJSurfaceRules {
 
     public static SurfaceRules.RuleSource makeRules() {
         return SurfaceRules.sequence(
-                redOxideRules(),
+                redOxideCaveRules(),
                 mudCaveRules()
                 // Add more biome helper methods here, separated by commas
         );
     }
 
-    private static SurfaceRules.RuleSource redOxideRules() {
+    private static SurfaceRules.RuleSource redOxideCaveRules() {
 //        SurfaceRules.RuleSource redOxideCrystal = stateOf("cavesjits", "red_oxide_crystal_block");
         SurfaceRules.RuleSource redOxideCrystal = SurfaceRules.state(CaveMineralBlocks.RED_OXIDE_CRYSTAL_BLOCK.get().defaultBlockState());
         SurfaceRules.RuleSource redTerracotta = SurfaceRules.state(Blocks.RED_TERRACOTTA.defaultBlockState());
