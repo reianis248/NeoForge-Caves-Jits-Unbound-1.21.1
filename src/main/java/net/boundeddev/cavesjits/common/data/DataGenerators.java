@@ -2,6 +2,7 @@ package net.boundeddev.cavesjits.common.data;
 
 import net.boundeddev.cavesjits.CavesJits;
 import net.boundeddev.cavesjits.common.data.provider.*;
+import net.boundeddev.cavesjits.common.data.provider.lang.CJEnglishLanguageProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
@@ -36,6 +37,8 @@ public class DataGenerators {
         generator.addProvider(event.includeServer(), new CJBiomeTagProvider(packOutput, lookupProvider, existingFileHelper));
 
         generator.addProvider(event.includeServer(), new CJDataMapProvider(packOutput, lookupProvider));
+
+        generator.addProvider(event.includeServer(), new CJEnglishLanguageProvider(packOutput, "en_us"));
 
         generator.addProvider(event.includeClient(), new CJItemModelProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new CJBlockStateProvider(packOutput, existingFileHelper));

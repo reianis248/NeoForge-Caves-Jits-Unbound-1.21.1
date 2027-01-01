@@ -1,8 +1,7 @@
-package net.boundeddev.cavesjits.common.item.util;
+package net.boundeddev.cavesjits.common.util;
 
 import net.boundeddev.cavesjits.CavesJits;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.tags.BiomeTags;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
@@ -20,6 +19,7 @@ public class CJTags {
         public static final TagKey<Block> STALAGMITE = createTag("stalagmite");
 //        A Stalactite is a Drip Stone that hangs from the roof/top.
         public static final TagKey<Block> STALACTITE = createTag("stalactite");
+        public static final TagKey<Block> MUDDY_ORE = createTag("muddy_ore");
 
 
         public static final TagKey<Block> NEEDS_BRINECORE_TOOL = createTag("needs_brinecore_tool");
@@ -62,6 +62,7 @@ public class CJTags {
 
     public static class Biomes {
         public static final TagKey<Biome> CAVE_BIOMES = createTag("cave_biomes");
+        public static final TagKey<Biome> IS_MUD_CAVE = createTag("is_mud_cave");
 
 
         private static TagKey<Biome> createTag(String name) {

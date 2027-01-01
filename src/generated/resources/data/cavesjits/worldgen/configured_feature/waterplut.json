@@ -1,0 +1,8 @@
+{
+  "type": "cavesjits:nbt",
+  "config": {
+    "structures": [
+      "cavesjits:red_oxide_type/golden_birch"
+    ]
+  }
+}

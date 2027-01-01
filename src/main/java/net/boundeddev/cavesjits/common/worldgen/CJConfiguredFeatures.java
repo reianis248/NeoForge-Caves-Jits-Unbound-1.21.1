@@ -2,7 +2,7 @@ package net.boundeddev.cavesjits.common.worldgen;
 
 import net.boundeddev.cavesjits.CavesJits;
 import net.boundeddev.cavesjits.common.block.registries.CaveMineralBlocks;
-import net.boundeddev.cavesjits.common.item.util.CJTags;
+import net.boundeddev.cavesjits.common.util.CJTags;
 import net.boundeddev.cavesjits.common.world.feature.JitFeatures;
 import net.boundeddev.cavesjits.common.world.feature.configurations.NbtConfig;
 import net.minecraft.core.registries.Registries;
@@ -16,6 +16,8 @@ import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfigur
 import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
 import net.minecraft.world.level.levelgen.structure.templatesystem.RuleTest;
 import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
+import com.boundedteam.cogwork.common.utility.config.CogworkTagOreConfig;
+import com.boundedteam.cogwork.common.utility.CogworkFeatures;
 
 import java.util.List;
 
@@ -24,14 +26,17 @@ public class CJConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_TIDE_CRYSTAL_ORE_KEY = registerKey("tide_crystal_ore");
     public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_RUBY_ORE_KEY = registerKey("ruby_ore");
     public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_LUMINITE_ORE_KEY = registerKey("buried_luminite");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_MUDDY_DARKSTEEL_ORE_KEY = registerKey("muddy_darksteel_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_MUDDY_DARKSTEEL_ORE_KEY = registerKey("surface_muddy_darksteel_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> UNDERGROUND_MUDDY_DARKSTEEL_ORE_KEY = registerKey("underground_muddy_darksteel_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> UNDERGROUND_MUDDY_LUMINITE_ORE_KEY = registerKey("underground_muddy_luminite_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> UNDERGROUND_MUDDY_ORE_KEY = registerKey("underground_muddy_ore");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WATERPLUT_KEY = registerKey("waterplut");
 
 
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
 
         context.register(WATERPLUT_KEY, new ConfiguredFeature<>(
-                JitFeatures.NBT_FEATURE.get(),
+                JitFeatures.NBT.get(),
                 new NbtConfig(List.of(
                         ResourceLocation.fromNamespaceAndPath(CavesJits.MOD_ID, "red_oxide_type/golden_birch")
                 ))
@@ -40,6 +45,8 @@ public class CJConfiguredFeatures {
 
         RuleTest stoneReplaceables = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
         RuleTest sandReplaceables = new TagMatchTest(CJTags.Blocks.SAND_ORE_REPLACEABLES);
+        RuleTest darksteelMudReplaceables = new TagMatchTest(CJTags.Blocks.MUD_ORE_REPLACEABLES);
+        RuleTest luminiteMudReplaceables = new TagMatchTest(CJTags.Blocks.MUD_ORE_REPLACEABLES);
         RuleTest mudReplaceables = new TagMatchTest(CJTags.Blocks.MUD_ORE_REPLACEABLES);
 
         List<OreConfiguration.TargetBlockState> overworldTideCrystalOres = List.of(
@@ -48,9 +55,17 @@ public class CJConfiguredFeatures {
         List<OreConfiguration.TargetBlockState> overworldRubyOres = List.of(
                 OreConfiguration.target(stoneReplaceables, CaveMineralBlocks.RUBY_ORE.get().defaultBlockState())
         );
+
         List<OreConfiguration.TargetBlockState> overworldMudOres = List.of(
-                OreConfiguration.target(mudReplaceables, CaveMineralBlocks.MUDDY_DARKSTEEL_ORE.get().defaultBlockState())
+                OreConfiguration.target(darksteelMudReplaceables, CaveMineralBlocks.MUDDY_DARKSTEEL_ORE.get().defaultBlockState())
         );
+
+        /**
+        List<OreConfiguration.TargetBlockState> undergroundMudOres = List.of(
+                OreConfiguration.target(darksteelMudReplaceables, CaveMineralBlocks.MUDDY_DARKSTEEL_ORE.get().defaultBlockState()),
+                OreConfiguration.target(luminiteMudReplaceables, CaveMineralBlocks.MUDDY_LUMINITE_ORE.get().defaultBlockState())
+        );
+        **/
         List<OreConfiguration.TargetBlockState> overworldSandOres =List.of(
                 OreConfiguration.target(sandReplaceables, CaveMineralBlocks.BURIED_LUMINITE_ORE.get().defaultBlockState())
         );
@@ -59,6 +74,16 @@ public class CJConfiguredFeatures {
         register(context, OVERWORLD_RUBY_ORE_KEY, Feature.ORE, new OreConfiguration(overworldRubyOres, 3));
         register(context, OVERWORLD_LUMINITE_ORE_KEY, Feature.ORE, new  OreConfiguration(overworldSandOres, 11));
         register(context, OVERWORLD_MUDDY_DARKSTEEL_ORE_KEY, Feature.ORE, new  OreConfiguration(overworldMudOres, 7));
+//        register(context, UNDERGROUND_MUDDY_DARKSTEEL_ORE_KEY, Feature.ORE, new  OreConfiguration(undergroundMudOres, 4));
+//        register(context, UNDERGROUND_MUDDY_LUMINITE_ORE_KEY, Feature.ORE, new  OreConfiguration(undergroundMudOres, 4));
+
+        /* Mud Tag */
+        register(
+                context,
+                UNDERGROUND_MUDDY_ORE_KEY,
+                CogworkFeatures.TAG_ORE.get(),
+                new CogworkTagOreConfig(mudReplaceables, CJTags.Blocks.MUDDY_ORE, 16)
+        );
     }
 
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {

@@ -68,7 +68,7 @@ public class CJRegion extends Region {
                 .humidity(Humidity.span(Humidity.WET, Humidity.HUMID))
                 .continentalness(Continentalness.span(Continentalness.NEAR_INLAND, Continentalness.MID_INLAND))
                 .erosion(Erosion.span(Erosion.EROSION_4, Erosion.EROSION_6))
-                .depth(Climate.Parameter.span(0.5F, 1.0F))
+                .depth(Climate.Parameter.span(0.87F, 1.0F))
                 .weirdness(Weirdness.span(Weirdness.MID_SLICE_NORMAL_ASCENDING, Weirdness.HIGH_SLICE_NORMAL_ASCENDING))
                 .build().forEach(point -> builder.add(point, MUD_CAVES));
 

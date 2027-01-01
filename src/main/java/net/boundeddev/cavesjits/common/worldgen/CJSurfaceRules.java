@@ -58,6 +58,7 @@ public class CJSurfaceRules {
         );
     }
 
+    /**
     private static SurfaceRules.RuleSource mudCaveRules() {
         SurfaceRules.RuleSource mud = SurfaceRules.state(Blocks.MUD.defaultBlockState());
         SurfaceRules.RuleSource packedMud = SurfaceRules.state(Blocks.PACKED_MUD.defaultBlockState());
@@ -67,6 +68,29 @@ public class CJSurfaceRules {
                 SurfaceRules.sequence(
                         SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.SURFACE, -0.1, 1.0), mud),
                         SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.SURFACE, -0.4, -0.1), packedMud)
+                )
+        );
+
+        return SurfaceRules.ifTrue(
+                SurfaceRules.isBiome(MUD_CAVES),
+                SurfaceRules.ifTrue(
+                        SurfaceRules.not(SurfaceRules.abovePreliminarySurface()),
+                        caveFloor
+                )
+        );
+    }
+    **/
+
+    private static SurfaceRules.RuleSource mudCaveRules() {
+//        SurfaceRules.RuleSource mud = SurfaceRules.state(Blocks.MUD.defaultBlockState());
+        SurfaceRules.RuleSource packedMud = SurfaceRules.state(Blocks.PACKED_MUD.defaultBlockState());
+
+        SurfaceRules.RuleSource caveFloor = SurfaceRules.ifTrue(
+                SurfaceRules.stoneDepthCheck(2, true, 0, CaveSurface.FLOOR),
+                SurfaceRules.sequence(
+//                        SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.CAVE_CHEESE, -0.1, 1.0), mud),
+                        SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.CAVE_CHEESE, -0.5, -0.2), packedMud),
+                        SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.SPAGHETTI_2D_THICKNESS, -0.7, -0.3), packedMud)
                 )
         );
 

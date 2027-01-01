@@ -1,7 +1,7 @@
 package net.boundeddev.cavesjits.common.data.provider;
 
 import net.boundeddev.cavesjits.CavesJits;
-import net.boundeddev.cavesjits.common.item.util.CJTags;
+import net.boundeddev.cavesjits.common.util.CJTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.PackOutput;
@@ -15,6 +15,8 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.CompletableFuture;
 
+import static net.boundeddev.cavesjits.CavesJits.*;
+
 public class CJBiomeTagProvider extends BiomeTagsProvider {
     public CJBiomeTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> provider, @Nullable ExistingFileHelper existingFileHelper) {
         super(output, provider, CavesJits.MOD_ID, existingFileHelper);
@@ -27,11 +29,19 @@ public class CJBiomeTagProvider extends BiomeTagsProvider {
 
         ResourceKey<Biome> redOxideCaves = ResourceKey.create(
                 Registries.BIOME,
-                ResourceLocation.fromNamespaceAndPath(CavesJits.MOD_ID, "red_oxide_caves")
+                ResourceLocation.fromNamespaceAndPath(MOD_ID, "red_oxide_caves")
+        );
+        ResourceKey<Biome> mudCaves = ResourceKey.create(
+                Registries.BIOME,
+                ResourceLocation.fromNamespaceAndPath(MOD_ID, "mud_caves")
         );
 
         this.tag(CJTags.Biomes.CAVE_BIOMES)
-                .add(redOxideCaves);
+                .add(redOxideCaves)
+                .add(mudCaves);
+
+        this.tag(CJTags.Biomes.IS_MUD_CAVE)
+                .add(mudCaves);
 
 
         tag(Tags.Biomes.IS_UNDERGROUND)

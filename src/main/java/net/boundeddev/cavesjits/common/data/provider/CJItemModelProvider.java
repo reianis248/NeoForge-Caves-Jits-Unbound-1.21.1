@@ -64,5 +64,11 @@ public class CJItemModelProvider extends ItemModelProvider {
         handheldItem(CJTools.DARKSTEEL_PICKAXE.get());
         handheldItem(CJTools.DARKSTEEL_SHOVEL.get());
         handheldItem(CJTools.DARKSTEEL_HOE.get());
+
+        handheldItem(CJTools.RED_OXIDE_SWORD.get());
+        handheldItem(CJTools.RED_OXIDE_AXE.get());
+        handheldItem(CJTools.RED_OXIDE_PICKAXE.get());
+        handheldItem(CJTools.RED_OXIDE_SHOVEL.get());
+        handheldItem(CJTools.RED_OXIDE_HOE.get());
     }
 }

@@ -29,6 +29,7 @@ public class CJItemTagProvider extends ItemTagsProvider {
                 .add(CJTools.RUBY_SWORD.get())
                 .add(CJTools.AMETHYST_SWORD.get())
                 .add(CJTools.EMERALD_SWORD.get())
+                .add(CJTools.RED_OXIDE_SWORD.get())
                 .add(CJTools.LUMINITE_SWORD.get())
                 .add(CJTools.DARKSTEEL_SWORD.get());
         tag(ItemTags.AXES)
@@ -37,6 +38,7 @@ public class CJItemTagProvider extends ItemTagsProvider {
                 .add(CJTools.RUBY_AXE.get())
                 .add(CJTools.AMETHYST_AXE.get())
                 .add(CJTools.EMERALD_AXE.get())
+                .add(CJTools.RED_OXIDE_AXE.get())
                 .add(CJTools.LUMINITE_AXE.get())
                 .add(CJTools.DARKSTEEL_AXE.get());
         tag(ItemTags.PICKAXES)
@@ -45,6 +47,7 @@ public class CJItemTagProvider extends ItemTagsProvider {
                 .add(CJTools.RUBY_AXE.get())
                 .add(CJTools.AMETHYST_AXE.get())
                 .add(CJTools.EMERALD_AXE.get())
+                .add(CJTools.RED_OXIDE_AXE.get())
                 .add(CJTools.LUMINITE_AXE.get())
                 .add(CJTools.DARKSTEEL_AXE.get());
         tag(ItemTags.SHOVELS)
@@ -53,6 +56,7 @@ public class CJItemTagProvider extends ItemTagsProvider {
                 .add(CJTools.RUBY_SHOVEL.get())
                 .add(CJTools.AMETHYST_SHOVEL.get())
                 .add(CJTools.EMERALD_SHOVEL.get())
+                .add(CJTools.RED_OXIDE_SHOVEL.get())
                 .add(CJTools.LUMINITE_SHOVEL.get())
                 .add(CJTools.DARKSTEEL_SHOVEL.get());
         tag(ItemTags.HOES)
@@ -61,6 +65,7 @@ public class CJItemTagProvider extends ItemTagsProvider {
                 .add(CJTools.RUBY_HOE.get())
                 .add(CJTools.AMETHYST_HOE.get())
                 .add(CJTools.EMERALD_HOE.get())
+                .add(CJTools.RED_OXIDE_HOE.get())
                 .add(CJTools.LUMINITE_HOE.get())
                 .add(CJTools.DARKSTEEL_HOE.get());
     }

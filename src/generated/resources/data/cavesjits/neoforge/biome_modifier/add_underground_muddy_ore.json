@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cavesjits:is_mud_cave",
+  "features": "cavesjits:underground_muddy_ore_placed",
+  "step": "underground_ores"
+}

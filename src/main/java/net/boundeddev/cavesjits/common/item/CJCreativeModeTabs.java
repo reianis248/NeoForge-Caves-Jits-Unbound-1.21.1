@@ -15,9 +15,9 @@ public class CJCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CavesJits.MOD_ID);
 
-    public static final Supplier<CreativeModeTab> CJ_UNBOUND = CREATIVE_MODE_TAB.register("cj_unbound",
+    public static final Supplier<CreativeModeTab> CAVESJITS = CREATIVE_MODE_TAB.register("cavesjits",
             () -> CreativeModeTab.builder()
-            .title(Component.translatable("creativetab.cavesjits.cjunbound"))
+            .title(Component.translatable("itemGroup.cavesjits"))
             .icon(() -> new ItemStack(CaveMineralItems.BRINECORE_SHARD.get()))
             .displayItems((parameters, output) -> {
                 // ITEMS
@@ -26,6 +26,7 @@ public class CJCreativeModeTabs {
                 output.accept(CaveMineralItems.RUBY);
                 output.accept(CaveMineralItems.RAW_DARKSTEEL);
                 output.accept(CaveMineralItems.DARKSTEEL_INGOT);
+                output.accept(CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD);
                 output.accept(CaveMineralItems.LUMINITE_SHARD);
 
                 // NATURAL BLOCKS
@@ -72,6 +73,12 @@ public class CJCreativeModeTabs {
                 output.accept(CJTools.RUBY_AXE);
                 output.accept(CJTools.RUBY_HOE);
                 output.accept(CJTools.RUBY_SWORD);
+
+                output.accept(CJTools.RED_OXIDE_SHOVEL);
+                output.accept(CJTools.RED_OXIDE_PICKAXE);
+                output.accept(CJTools.RED_OXIDE_AXE);
+                output.accept(CJTools.RED_OXIDE_HOE);
+                output.accept(CJTools.RED_OXIDE_SWORD);
 
                 output.accept(CJTools.LUMINITE_SHOVEL);
                 output.accept(CJTools.LUMINITE_PICKAXE);

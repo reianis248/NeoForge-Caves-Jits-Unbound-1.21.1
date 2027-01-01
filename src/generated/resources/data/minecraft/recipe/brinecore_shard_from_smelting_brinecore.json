@@ -3,7 +3,7 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 0.25,
-  "group": "brinecore_shard",
+  "group": "brinecore",
   "ingredient": {
     "item": "cavesjits:brinecore"
   },

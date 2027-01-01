@@ -18,6 +18,7 @@ public class CJBlockStateProvider extends BlockStateProvider {
         blockWithItem(CaveMineralBlocks.TIDE_CRYSTAL_ORE);
         blockWithItem(CaveMineralBlocks.RUBY_ORE);
         blockWithItem(CaveMineralBlocks.BURIED_LUMINITE_ORE);
+        blockWithItem(CaveMineralBlocks.MUDDY_LUMINITE_ORE);
         blockWithItem(CaveMineralBlocks.MUDDY_DARKSTEEL_ORE);
         blockWithItem(CaveMineralBlocks.RED_OXIDE_CRYSTAL_BLOCK);
     }

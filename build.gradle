@@ -58,6 +58,9 @@ repositories {
         name = 'Forge'
         url = "https://maven.minecraftforge.net"
     }
+    flatDir {
+        dir 'libs'
+    }
 }
 
 base {
@@ -117,6 +120,7 @@ dependencies {
     compileOnly group:'org.spongepowered', name: 'mixin', version: '0.8.5'
     implementation "com.github.glitchfiend:GlitchCore-neoforge:1.21.1-2.1.0.0"
     implementation "com.github.glitchfiend:TerraBlender-neoforge:1.21.1-4.1.0.8"
+    implementation 'com.boundedteam.cogwork:cogwork:0.1+beta.3'
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {

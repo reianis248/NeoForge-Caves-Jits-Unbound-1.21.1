@@ -46,7 +46,8 @@ public class CJBlockLootTableProvider extends BlockLootSubProvider {
 
         dropSelf(CJBuildingBlocks.MARBLE_BRICKS.get());
         dropSelf(CJBuildingBlocks.MARBLE_BRICK_STAIRS.get());
-        dropSelf(CJBuildingBlocks.MARBLE_BRICK_SLAB.get());
+        add(CJBuildingBlocks.MARBLE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(CJBuildingBlocks.MARBLE_BRICK_SLAB.get()));
 
 
         add(CaveMineralBlocks.BRINECORE.get(),
@@ -56,7 +57,9 @@ public class CJBlockLootTableProvider extends BlockLootSubProvider {
         add(CaveMineralBlocks.RUBY_ORE.get(),
                 block -> createMultipleOreDrops(CaveMineralBlocks.RUBY_ORE.get(), CaveMineralItems.RUBY.get(),  1, 2));
         add(CaveMineralBlocks.BURIED_LUMINITE_ORE.get(),
-                block -> createMultipleOreDrops(CaveMineralBlocks.BURIED_LUMINITE_ORE.get(), CaveMineralItems.LUMINITE_SHARD.get(),  1, 2));
+                block -> createMultipleOreDrops(CaveMineralBlocks.BURIED_LUMINITE_ORE.get(), CaveMineralItems.LUMINITE_SHARD.get(),  1, 3));
+        add(CaveMineralBlocks.MUDDY_LUMINITE_ORE.get(),
+                block -> createMultipleOreDrops(CaveMineralBlocks.MUDDY_LUMINITE_ORE.get(), CaveMineralItems.RAW_DARKSTEEL.get(),  1, 2));
         add(CaveMineralBlocks.MUDDY_DARKSTEEL_ORE.get(),
                 block -> createMultipleOreDrops(CaveMineralBlocks.MUDDY_DARKSTEEL_ORE.get(), CaveMineralItems.RAW_DARKSTEEL.get(), 1, 4));
         add(CaveMineralBlocks.RED_OXIDE_CRYSTAL_BLOCK.get(),
@@ -81,7 +84,8 @@ public class CJBlockLootTableProvider extends BlockLootSubProvider {
     protected Iterable<Block> getKnownBlocks() {
         return Stream.of(
                         CaveMineralBlocks.MINERALBLOCK,
-                        CaveStoneBlocks.STONYBLOCK
+                        CaveStoneBlocks.STONYBLOCK,
+                        CJBuildingBlocks.BUILDINGBLOCK
                 )
                 .flatMap(deferredRegister -> deferredRegister.getEntries().stream())
                 .map(Holder::value)

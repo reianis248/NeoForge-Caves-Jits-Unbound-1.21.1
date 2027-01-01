@@ -370,6 +370,46 @@ public class CJRecipeProvider extends RecipeProvider implements IConditionBuilde
                 .define('S', Items.STICK)
                 .unlockedBy("has_darksteel_ingot", has(CaveMineralItems.DARKSTEEL_INGOT)).save(recipeOutput);
 
+// Red Oxide
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, CJTools.RED_OXIDE_SWORD.get())
+                .pattern(" R ")
+                .pattern(" R ")
+                .pattern(" S ")
+                .define('R', CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD.get())
+                .define('S', Items.STICK)
+                .unlockedBy("has_red_oxide_crystal_shard", has(CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, CJTools.RED_OXIDE_AXE.get())
+                .pattern("RR ")
+                .pattern("RS ")
+                .pattern(" S ")
+                .define('R', CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD.get())
+                .define('S', Items.STICK)
+                .unlockedBy("has_red_oxide_crystal_shard", has(CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, CJTools.RED_OXIDE_PICKAXE.get())
+                .pattern("RRR")
+                .pattern(" S ")
+                .pattern(" S ")
+                .define('R', CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD.get())
+                .define('S', Items.STICK)
+                .unlockedBy("has_red_oxide_crystal_shard", has(CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, CJTools.RED_OXIDE_SHOVEL.get())
+                .pattern(" R ")
+                .pattern(" S ")
+                .pattern(" S ")
+                .define('R', CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD.get())
+                .define('S', Items.STICK)
+                .unlockedBy("has_red_oxide_crystal_shard", has(CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, CJTools.RED_OXIDE_HOE.get())
+                .pattern("RR ")
+                .pattern(" S ")
+                .pattern(" S ")
+                .define('R', CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD.get())
+                .define('S', Items.STICK)
+                .unlockedBy("has_red_oxide_crystal_shard", has(CaveMineralItems.RED_OXIDE_CRYSTAL_SHARD)).save(recipeOutput);
     }
 
 // "Recipe to my Namespace" Helper Method (IF NEEDED)

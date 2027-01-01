@@ -1,0 +1,11 @@
+{
+  "type": "cogwork:tag_ore",
+  "config": {
+    "output_tag": "cavesjits:muddy_ore",
+    "target": {
+      "predicate_type": "minecraft:tag_match",
+      "tag": "cavesjits:mud_ore_replaceables"
+    },
+    "tries": 16
+  }
+}

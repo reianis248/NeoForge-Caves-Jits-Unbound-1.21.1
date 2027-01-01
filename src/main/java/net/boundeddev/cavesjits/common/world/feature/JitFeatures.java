@@ -13,6 +13,6 @@ public class JitFeatures {
 
     public static final DeferredHolder<Feature<?>, Feature<CJCavePocketConfiguration>> CJU_CAVE_POCKET =
             FEATURES.register("cju_cave_pocket", () -> new CJCavePocketFeature(CJCavePocketConfiguration.CODEC));
-    public static final DeferredHolder<Feature<?>, NbtFeature> NBT_FEATURE =
-            FEATURES.register("nbt_feature", () -> new NbtFeature(NbtConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, NbtFeature> NBT =
+            FEATURES.register("nbt", () -> new NbtFeature(NbtConfig.CODEC));
 }

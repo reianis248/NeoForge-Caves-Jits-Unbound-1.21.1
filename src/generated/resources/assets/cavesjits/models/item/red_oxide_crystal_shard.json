@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cavesjits:item/red_oxide_crystal_shard"
+  }
+}

@@ -25,6 +25,7 @@ public class CaveMineralBlocks {
                     .strength(3.7F)
                     .requiresCorrectToolForDrops()
                     .mapColor(MapColor.COLOR_YELLOW)));
+
     public static final DeferredBlock<Block> TIDE_CRYSTAL_ORE = registerMineralBlock(
             "tide_crystal_ore",
             () -> new Block(BlockBehaviour.Properties.of()
@@ -39,6 +40,7 @@ public class CaveMineralBlocks {
                     .strength(3.0F)
                     .requiresCorrectToolForDrops()
                     .mapColor(MapColor.STONE)));
+
     public static final DeferredBlock<Block> MUDDY_DARKSTEEL_ORE = registerMineralBlock(
             "muddy_darksteel_ore",
             () -> new Block(BlockBehaviour.Properties.of()
@@ -46,6 +48,7 @@ public class CaveMineralBlocks {
                     .strength(4.0F)
                     .requiresCorrectToolForDrops()
                     .mapColor(MapColor.COLOR_BROWN)));
+
     public static final DeferredBlock<Block> BURIED_LUMINITE_ORE = registerMineralBlock(
             "buried_luminite_ore",
             () -> new Block(DropExperienceBlock.Properties.of()
@@ -53,6 +56,14 @@ public class CaveMineralBlocks {
                     .strength(5.0F)
                     .requiresCorrectToolForDrops()
                     .mapColor(MapColor.SAND)));
+    public static final DeferredBlock<Block> MUDDY_LUMINITE_ORE = registerMineralBlock(
+            "muddy_luminite_ore",
+            () -> new Block(DropExperienceBlock.Properties.of()
+                    .sound(SoundType.PACKED_MUD)
+                    .strength(5.0F)
+                    .requiresCorrectToolForDrops()
+                    .mapColor(MapColor.COLOR_BROWN)));
+
     public static final DeferredBlock<Block> RED_OXIDE_CRYSTAL_BLOCK = registerMineralBlock(
             "red_oxide_crystal_block",
             () -> new Block(BlockBehaviour.Properties.of()
@@ -68,6 +79,7 @@ public class CaveMineralBlocks {
                     .strength(3.0F)
                     .requiresCorrectToolForDrops()
                     .mapColor(MapColor.TERRACOTTA_WHITE)));
+
     public static final DeferredBlock<Block> LEAD_ORE = registerMineralBlock(
             "lead_ore",
             () -> new Block(BlockBehaviour.Properties.of()
